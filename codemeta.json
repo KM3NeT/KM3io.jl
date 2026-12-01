@@ -1,0 +1,94 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "KM3io.jl",
+  "description": "High-performance I/O functions and utilities for KM3NeT data formats such as ROOT (online/offline), DETX/DATX (detector geometry and calibrations), HDF5 and acoustics, implemented in pure Julia without a dependency on ROOT.",
+  "identifier": "2cab5852-6f21-4982-99b0-6a4792870cfb",
+  "version": "0.18.25",
+  "dateCreated": "2019-11-28",
+  "dateModified": "2026-07-13",
+  "license": "https://spdx.org/licenses/MIT",
+  "codeRepository": "https://git.km3net.de/common/KM3io.jl",
+  "issueTracker": "https://git.km3net.de/common/KM3io.jl/-/issues",
+  "continuousIntegration": "https://git.km3net.de/common/KM3io.jl/pipelines",
+  "readme": "https://git.km3net.de/common/KM3io.jl/-/blob/main/README.md",
+  "softwareHelp": "https://common.pages.km3net.de/KM3io.jl/stable",
+  "relatedLink": [
+    "https://github.com/KM3NeT/KM3io.jl",
+    "https://common.pages.km3net.de/KM3io.jl/dev"
+  ],
+  "programmingLanguage": {
+    "@type": "ComputerLanguage",
+    "name": "Julia",
+    "url": "https://julialang.org"
+  },
+  "runtimePlatform": "Julia 1.10",
+  "operatingSystem": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "developmentStatus": "active",
+  "keywords": [
+    "KM3NeT",
+    "neutrino",
+    "astroparticle physics",
+    "ROOT",
+    "HDF5",
+    "data format",
+    "I/O",
+    "Julia"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Tamas",
+      "familyName": "Gal",
+      "email": "tgal@km3net.de",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Erlangen Centre for Astroparticle Physics (ECAP), Friedrich-Alexander-Universitaet Erlangen-Nuernberg"
+      }
+    }
+  ],
+  "contributor": [
+    {
+      "@type": "Person",
+      "givenName": "Johannes",
+      "familyName": "Schumann",
+      "email": "johannes.schumann@fau.de",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Erlangen Centre for Astroparticle Physics (ECAP), Friedrich-Alexander-Universitaet Erlangen-Nuernberg"
+      }
+    }
+  ],
+  "maintainer": {
+    "@type": "Person",
+    "givenName": "Tamas",
+    "familyName": "Gal",
+    "email": "tgal@km3net.de"
+  },
+  "copyrightHolder": [
+    {
+      "@type": "Person",
+      "name": "Tamas Gal"
+    }
+  ],
+  "copyrightYear": 2019,
+  "softwareRequirements": [
+    "https://github.com/JuliaHEP/UnROOT.jl",
+    "https://git.km3net.de/common/KM3Base.jl",
+    "https://github.com/JuliaArrays/StaticArrays.jl",
+    "https://github.com/JuliaIO/JSON.jl",
+    "https://github.com/timholy/ProgressMeter.jl",
+    "https://github.com/JuliaLang/PrecompileTools.jl",
+    "https://github.com/JuliaDocs/DocStringExtensions.jl",
+    "https://github.com/JuliaPackaging/Requires.jl"
+  ],
+  "softwareSuggestions": [
+    "https://github.com/JuliaIO/HDF5.jl",
+    "https://git.km3net.de/common/KM3DB.jl",
+    "https://git.km3net.de/common/KM3Aux.jl"
+  ]
+}
